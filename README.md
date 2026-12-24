@@ -1,28 +1,9 @@
-<p align="center">
-  <b>.NET Backend Engineer</b> · Marketplace / E-commerce · Event-driven systems
-</p>
+[![Igor Suslov, Senior Backend Engineer, .NET](https://sslvgr.github.io/og-en.png)](https://sslvgr.github.io/)
 
-### What I do
+I design the customer side of a marketplace: orders, payments, stock and delivery.
 
-- Build and maintain backend services for a marketplace (e-commerce domain)
-- Integrate services via **Kafka**: event contracts, versioning, retries, idempotency, DLQ patterns
-- Work with **persistence** in projects: data modeling, migrations, sync strategies, consistency
-- Improve **reliability**: logging/metrics/alerts, incident analysis, preventing regressions
-- Performance work for a mid-traffic service: caching (Redis), query tuning
+I also build the environment where AI agents write that code and deterministic tools verify it: architecture rules, static analysis, integration and mutation testing.
 
-<br/>
+**Stack:** C#, .NET, PostgreSQL, Kafka, Redis, Kubernetes, OpenTelemetry
 
-### Tech
-
-<img src="https://skillicons.dev/icons?i=dotnet,postgres,redis,kafka,elasticsearch,docker,kubernetes,azure,linux" />
-
-<br/>
-
-### LeetCode Stats
-
-<p >
-  <img src="https://badges.peiyuan.ch/leetcode/sslvgr/solved?difficulty=all" />
-  <img src="https://badges.peiyuan.ch/leetcode/sslvgr/solved?difficulty=easy" />
-  <img src="https://badges.peiyuan.ch/leetcode/sslvgr/solved?difficulty=medium" />
-  <img src="https://badges.peiyuan.ch/leetcode/sslvgr/solved?difficulty=hard" />
-</p>
+[Website](https://sslvgr.github.io/) · [Resume](https://sslvgr.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/sslvgr/) · [Telegram](https://t.me/sslvgr)
